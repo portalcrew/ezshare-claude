@@ -46,7 +46,7 @@
         "dependency-cruiser": "18.7.2",
         "fake-indexeddb": "6.2.8",
         "happy-dom": "21.0.4",
-        "knip": "6.45.1",
+        "knip": "6.49.0",
         "tailwindcss": "4.3.5",
         "typescript": "7.0.2",
         "vite": "8.3.8",
